@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LUNA NAVIGATOR — المنهجية والبيانات</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="method"
+      data-title-ar="LUNA NAVIGATOR — المنهجية والبيانات"
+      data-title-en="LUNA NAVIGATOR — Method and data">
+<div class="shell">
+<main>
+  <div class="eyebrow"><i></i><span>METHOD / DATA</span></div>
+  <h1 data-t-ar="المنهجية والبيانات" data-t-en="Method and data">المنهجية والبيانات</h1>
+  <p class="lead" data-t-ar="الأداة تجيب على سؤال تحدي «Lunar Landing Site Navigator»: مقارنة مواقع هبوط وتواريخ بسرعة، بإظهار موضع الشمس والأرض بالنسبة لخط الأفق، لتقدير الطاقة الشمسية ونوافذ الاتصال المباشر مع الأرض."
+     data-t-en="The tool answers the Lunar Landing Site Navigator challenge question: compare landing sites and dates quickly by showing where the Sun and Earth sit relative to the horizon, so solar power and direct-to-Earth comms windows can be judged.">الأداة تجيب على سؤال تحدي «Lunar Landing Site Navigator»: مقارنة مواقع هبوط وتواريخ بسرعة، بإظهار موضع الشمس والأرض بالنسبة لخط الأفق، لتقدير الطاقة الشمسية ونوافذ الاتصال المباشر مع الأرض.</p>
+  <p class="small muted" data-t-ar="المناطق الثلاث مأخوذة من قائمة ناسا للمناطق المرشّحة لمهمة Artemis III (إعلان أغسطس 2022)، وتُستخدم هنا كتمرين لاختيار موقع هبوط عند القطب الجنوبي لا كتخطيط لهبوط Artemis: تحديث أكتوبر 2024 قلّص القائمة إلى تسع مناطق ولم يبقَ من الثلاث إلا كتلة مالابير، ومهمة Artemis III صارت في 2027 اختبارًا لمعدّات الهبوط في مدار أرضي منخفض والهبوط المأهول مستهدف في 2028."
+     data-t-en="The three regions come from NASA's Artemis III candidate landing region list (August 2022 announcement) and are used here as a south-pole landing-site exercise, not as a plan for an Artemis landing: the October 2024 update cut the list to nine regions and only Malapert Massif survives from these three, and Artemis III itself is now a 2027 low-Earth-orbit lander test with the crewed landing targeted for 2028.">المناطق الثلاث مأخوذة من قائمة ناسا للمناطق المرشّحة لمهمة Artemis III (إعلان أغسطس 2022)، وتُستخدم هنا كتمرين لاختيار موقع هبوط عند القطب الجنوبي لا كتخطيط لهبوط Artemis: تحديث أكتوبر 2024 قلّص القائمة إلى تسع مناطق ولم يبقَ من الثلاث إلا كتلة مالابير، ومهمة Artemis III صارت في 2027 اختبارًا لمعدّات الهبوط في مدار أرضي منخفض والهبوط المأهول مستهدف في 2028.</p>
+
+  <div class="sec-head" style="margin-top:34px"><span class="num">01</span>
+    <h2 data-t-ar="ما تحسبه الأداة" data-t-en="What the tool computes">ما تحسبه الأداة</h2></div>
+  <div class="tbl-wrap"><table>
+    <thead><tr>
+      <th data-t-ar="السؤال" data-t-en="Question">السؤال</th>
+      <th data-t-ar="كيف حُسب" data-t-en="How it is computed">كيف حُسب</th></tr></thead>
+    <tbody>
+      <tr><td data-t-ar="إضاءة الشمس والظلام" data-t-en="Sunlight and darkness">إضاءة الشمس والظلام</td>
+          <td data-t-ar="خرائط LOLA المنشورة بدقة 60 متر (متوسط 2009–2013)، ثم حساب زمني عند كل تاريخ من Horizons مقارنًا بخط الأفق المحلي." data-t-en="Published LOLA 60 m maps (2009–2013 average), then a time-stepped computation at each date from Horizons against the local horizon.">خرائط LOLA المنشورة بدقة 60 متر (متوسط 2009–2013)، ثم حساب زمني عند كل تاريخ من Horizons مقارنًا بخط الأفق المحلي.</td></tr>
+      <tr><td data-t-ar="رؤية الأرض ونوافذ الاتصال" data-t-en="Earth visibility and comms windows">رؤية الأرض ونوافذ الاتصال</td>
+          <td data-t-ar="نفس الطريقة مع قرص الأرض بدل الشمس، من منتج AVGVISIB Earth المنشور ومن Horizons." data-t-en="The same method with the Earth disc instead of the Sun, from the published AVGVISIB Earth product and from Horizons.">نفس الطريقة مع قرص الأرض بدل الشمس، من منتج AVGVISIB Earth المنشور ومن Horizons.</td></tr>
+      <tr><td data-t-ar="التضاريس والميل" data-t-en="Terrain and slope">التضاريس والميل</td>
+          <td data-t-ar="خرائط ميل LOLA بدقة 5 متر/بكسل حول كل منطقة، على مربع 15×15 كم." data-t-en="LOLA 5 m/pixel slope maps around each region, on a 15×15 km square.">خرائط ميل LOLA بدقة 5 متر/بكسل حول كل منطقة، على مربع 15×15 كم.</td></tr>
+      <tr><td data-t-ar="مقارنة التواريخ" data-t-en="Date comparison">مقارنة التواريخ</td>
+          <td data-t-ar="48 تاريخًا توضيحيًا (يوم 1 و16 من كل شهر، 2027–2028)، مدة سطحية 6.5 يوم، خطوة ساعة واحدة. ليست نوافذ هبوط لمهمة Artemis III." data-t-en="48 illustrative dates (day 1 and 16 of each month, 2027–2028), 6.5-day surface stay, one-hour steps. Not Artemis III landing windows.">48 تاريخًا توضيحيًا (يوم 1 و16 من كل شهر، 2027–2028)، مدة سطحية 6.5 يوم، خطوة ساعة واحدة. ليست نوافذ هبوط لمهمة Artemis III.</td></tr>
+      <tr><td data-t-ar="الترتيب والحساسية" data-t-en="Ranking and sensitivity">الترتيب والحساسية</td>
+          <td data-t-ar="درجات معيارية (0–1) لثلاثة عوامل، ومسح كامل لفضاء الأوزان بخطوة 0.02." data-t-en="Normalised scores (0–1) on three factors, with a full sweep of the weight space at 0.02 steps.">درجات معيارية (0–1) لثلاثة عوامل، ومسح كامل لفضاء الأوزان بخطوة 0.02.</td></tr>
+      <tr><td data-t-ar="قرار الطوارئ" data-t-en="Contingency decision">قرار الطوارئ</td>
+          <td data-t-ar="حدود تشغيلية يحددها المستخدم؛ إن فشل الموقع المتصدر تسمّي الأداة البديل الصالح." data-t-en="User-set operating thresholds; if the leading site fails them the tool names the valid fallback.">حدود تشغيلية يحددها المستخدم؛ إن فشل الموقع المتصدر تسمّي الأداة البديل الصالح.</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="sec-head" style="margin-top:34px"><span class="num">02</span>
+    <h2 data-t-ar="البيانات" data-t-en="Data">البيانات</h2></div>
+  <div class="tbl-wrap"><table>
+    <thead><tr>
+      <th data-t-ar="المصدر" data-t-en="Source">المصدر</th>
+      <th data-t-ar="ما استُخدم منه" data-t-en="What was used">ما استُخدم منه</th>
+      <th data-t-ar="الرابط" data-t-en="Link">الرابط</th></tr></thead>
+    <tbody>
+      <tr><td>NASA GSFC PGDA — <span data-t-ar="منتج 78" data-t-en="product 78">منتج 78</span></td>
+          <td data-t-ar="نماذج ارتفاع وميل بدقة 5 متر للمواقع 01 و07 و23 (GeoTIFF، إطار MOON_ME)." data-t-en="5 m elevation and slope models for sites 01, 07 and 23 (GeoTIFF, MOON_ME frame).">نماذج ارتفاع وميل بدقة 5 متر للمواقع 01 و07 و23 (GeoTIFF، إطار MOON_ME).</td>
+          <td class="small mono">pgda.gsfc.nasa.gov/products/78</td></tr>
+      <tr><td>LOLA Illumination Products (MIT)</td>
+          <td data-t-ar="AVGVISIB_85S_060M_201608 ونسخة الأرض، وخريطة الظل الدائم LPSR للتحقق." data-t-en="AVGVISIB_85S_060M_201608 and its Earth version, plus the LPSR permanent-shadow map for verification.">AVGVISIB_85S_060M_201608 ونسخة الأرض، وخريطة الظل الدائم LPSR للتحقق.</td>
+          <td class="small mono">imbrium.mit.edu/BROWSE/EXTRAS/ILLUMINATION/</td></tr>
+      <tr><td>JPL Horizons</td>
+          <td data-t-ar="سمت وارتفاع الشمس والأرض من مركز كل منطقة، كل ساعة، 2027–2028." data-t-en="Sun and Earth azimuth and elevation from each region centre, hourly, 2027–2028.">سمت وارتفاع الشمس والأرض من مركز كل منطقة، كل ساعة، 2027–2028.</td>
+          <td class="small mono">ssd.jpl.nasa.gov/horizons/</td></tr>
+      <tr><td data-t-ar="NASA — قائمة المناطق المرشّحة (2022)" data-t-en="NASA — candidate regions (2022)">NASA — قائمة المناطق المرشّحة (2022)</td>
+          <td data-t-ar="تعريف المناطق الثلاث وحجم كل منطقة (15×15 كم)." data-t-en="The definition of the three regions and the size of each (15×15 km).">تعريف المناطق الثلاث وحجم كل منطقة (15×15 كم).</td>
+          <td class="small mono">nasa.gov (19 Aug 2022)</td></tr>
+      <tr><td data-t-ar="NASA — تحديث المناطق المرشّحة (2024)" data-t-en="NASA — candidate regions update (2024)">NASA — تحديث المناطق المرشّحة (2024)</td>
+          <td data-t-ar="قلّص القائمة إلى تسع مناطق؛ لم يبقَ من الثلاث إلا كتلة مالابير." data-t-en="Cut the list to nine regions; only Malapert Massif survives from the three.">قلّص القائمة إلى تسع مناطق؛ لم يبقَ من الثلاث إلا كتلة مالابير.</td>
+          <td class="small mono">nasa.gov (28 Oct 2024)</td></tr>
+      <tr><td data-t-ar="NASA — خطة Artemis III الحالية (2026)" data-t-en="NASA — current Artemis III plan (2026)">NASA — خطة Artemis III الحالية (2026)</td>
+          <td data-t-ar="Artemis III في 2027 اختبار لمعدّات الهبوط في مدار أرضي منخفض؛ الهبوط المأهول مستهدف في 2028." data-t-en="Artemis III is a 2027 low-Earth-orbit lander test; the crewed landing is targeted for 2028.">Artemis III في 2027 اختبار لمعدّات الهبوط في مدار أرضي منخفض؛ الهبوط المأهول مستهدف في 2028.</td>
+          <td class="small mono">nasa.gov (23 Oct 2026)</td></tr>
+      <tr><td data-t-ar="NASA SVS CGI Moon Kit" data-t-en="NASA SVS CGI Moon Kit">NASA SVS CGI Moon Kit</td>
+          <td data-t-ar="خريطة ألوان LRO/LOLA للقمر كاملًا، تُستخدم لخريطة سطح المجسّم ثلاثي الأبعاد." data-t-en="LRO/LOLA colour map of the full Moon, used as the surface map of the 3D globe.">خريطة ألوان LRO/LOLA للقمر كاملًا، تُستخدم لخريطة سطح المجسّم ثلاثي الأبعاد.</td>
+          <td class="small mono">svs.gsfc.nasa.gov/4720</td></tr>
+      <tr><td data-t-ar="Moon Trek / QuickMap (موارد التحدي)" data-t-en="Moon Trek / QuickMap (challenge resources)">Moon Trek / QuickMap (موارد التحدي)</td>
+          <td data-t-ar="مرجع بصري وطبقات إضاءة بديلة؛ لم تُستخدم أرقامها في الحساب." data-t-en="Visual reference and alternative illumination layers; their numbers are not used in any computation.">مرجع بصري وطبقات إضاءة بديلة؛ لم تُستخدم أرقامها في الحساب.</td>
+          <td class="small mono">trek.nasa.gov · quickmap.lroc.asu.edu</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="sec-head" style="margin-top:34px"><span class="num">03</span>
+    <h2 data-t-ar="طريقة الحساب" data-t-en="How it is computed">طريقة الحساب</h2></div>
+  <ul>
+    <li data-th-ar="<strong>المساحة:</strong> مربع 15×15 كم حول مركز كل منطقة (نفس مقاس مناطق ناسا المرشّحة)، أي 225 كم²." data-th-en="<strong>Area:</strong> a 15×15 km square around each region centre (the size of NASA's candidate regions), 225 km²."><strong>المساحة:</strong> مربع 15×15 كم حول مركز كل منطقة (نفس مقاس مناطق ناسا المرشّحة)، أي 225 كم².</li>
+    <li data-th-ar="<strong>الإسقاط:</strong> ستيريوغرافي قطبي جنوبي، نصف قطر 1737.4 كم، مقياس صحيح عند القطب. تحققنا منه بمطابقة مراكز المناطق مع الإحداثيات المنشورة." data-th-en="<strong>Projection:</strong> south polar stereographic, radius 1737.4 km, true scale at the pole. Checked by matching region centres against the published coordinates."><strong>الإسقاط:</strong> ستيريوغرافي قطبي جنوبي، نصف قطر 1737.4 كم، مقياس صحيح عند القطب. تحققنا منه بمطابقة مراكز المناطق مع الإحداثيات المنشورة.</li>
+    <li data-th-ar="<strong>خط الأفق:</strong> لكل نقطة من تسع نقاط داخل المنطقة، أقصى زاوية ارتفاع للتضاريس في كل اتجاه من 1° من السمت، من نموذج 5 متر، حتى حافة النموذج (5–16 كم)." data-th-en="<strong>Horizon:</strong> for each of nine points in the region, the maximum terrain elevation angle in every azimuth direction at 1° steps, from the 5 m model, out to the model edge (5–16 km)."><strong>خط الأفق:</strong> لكل نقطة من تسع نقاط داخل المنطقة، أقصى زاوية ارتفاع للتضاريس في كل اتجاه من 1° من السمت، من نموذج 5 متر، حتى حافة النموذج (5–16 كم).</li>
+    <li data-th-ar="<strong>الرؤية:</strong> الشمس مرئية عندما يتجاوز ارتفاعها زاوية الأفق في سمتتها؛ والأرض كذلك." data-th-en="<strong>Visibility:</strong> the Sun is visible when its elevation clears the horizon angle in its own azimuth; the same for Earth."><strong>الرؤية:</strong> الشمس مرئية عندما يتجاوز ارتفاعها زاوية الأفق في سمتتها؛ والأرض كذلك.</li>
+    <li data-th-ar="<strong>الترتيب:</strong> درجات معيارية بين المناطق الثلاث لكل عامل، ثم مجموع موزون. الأوزان المتساوية قيمة افتراضية نائبة حتى يختارها صاحب المشروع." data-th-en="<strong>Ranking:</strong> normalised scores across the three sites for each factor, then a weighted sum. Equal weights are a default placeholder until the project owner chooses them."><strong>الترتيب:</strong> درجات معيارية بين المناطق الثلاث لكل عامل، ثم مجموع موزون. الأوزان المتساوية قيمة افتراضية نائبة حتى يختارها صاحب المشروع.</li>
+    <li data-th-ar="<strong>الحساسية:</strong> 1,326 نقطة وزن (خطوة 0.02) × 48 تاريخًا = 63,648 حالة، تُحسب مرة واحدة وتُخزَّن، فلا يحسب المتصفح شيئًا ثقيلًا." data-th-en="<strong>Sensitivity:</strong> 1,326 weight points (0.02 steps) × 48 dates = 63,648 cases, computed once and stored, so the browser never runs a heavy calculation."><strong>الحساسية:</strong> 1,326 نقطة وزن (خطوة 0.02) × 48 تاريخًا = 63,648 حالة، تُحسب مرة واحدة وتُخزَّن، فلا يحسب المتصفح شيئًا ثقيلًا.</li>
+  </ul>
+
+  <div class="sec-head" style="margin-top:34px"><span class="num">04</span>
+    <h2 data-t-ar="المجسّم ثلاثي الأبعاد" data-t-en="The 3D views">المجسّم ثلاثي الأبعاد</h2></div>
+  <ul>
+    <li data-th-ar="<strong>قمر ثلاثي الأبعاد:</strong> كرة حقيقية بخرائط ألوان LRO/LOLA ونموذج ارتفاع دقيق للتفاصيل، مع إضاءة شمسية حقيقية الاتجاه ونجوم في الخلفية. اسحبه لتدويره." data-th-en="<strong>3D Moon:</strong> a real sphere with the LRO/LOLA colour map and a height-derived bump map, lit by a directional Sun with a star field behind. Drag it to spin."><strong>قمر ثلاثي الأبعاد:</strong> كرة حقيقية بخرائط ألوان LRO/LOLA ونموذج ارتفاع دقيق للتفاصيل، مع إضاءة شمسية حقيقية الاتجاه ونجوم في الخلفية. اسحبه لتدويره.</li>
+    <li data-th-ar="<strong>تضاريس الموقع:</strong> نموذج ارتفاع LOLA بدقة 5 متر نفسه المستخدم في كل الحسابات، مصغَّر 8× إلى شبكة 40 متر (375×375 نقطة على 15×15 كم)." data-th-en="<strong>Site terrain:</strong> the same 5 m LOLA elevation model used in every calculation, downsampled 8× to a 40 m grid (375×375 points over 15×15 km)."><strong>تضاريس الموقع:</strong> نموذج ارتفاع LOLA بدقة 5 متر نفسه المستخدم في كل الحسابات، مصغَّر 8× إلى شبكة 40 متر (375×375 نقطة على 15×15 كم).</li>
+    <li data-th-ar="<strong>التضخيم الرأسي ×3:</strong> الارتفاعات في الصورة مضروبة في 3 للعرض فقط، فالمنحدرات تبدو أحدّ ثلاث مرات من الحقيقة. الرقم ظاهر دائمًا أعلى الشاشة." data-th-en="<strong>Vertical exaggeration ×3:</strong> heights in the view are multiplied by 3 for display only, so slopes look three times sharper than reality. The factor is always shown at the top of the screen."><strong>التضخيم الرأسي ×3:</strong> الارتفاعات في الصورة مضروبة في 3 للعرض فقط، فالمنحدرات تبدو أحدّ ثلاث مرات من الحقيقة. الرقم ظاهر دائمًا أعلى الشاشة.</li>
+    <li data-th-ar="<strong>القراءة تحت المؤشر:</strong> الارتفاع من نموذج الارتفاع، والميل من منتج LOLA المنشور للميل (5 متر) مصغَّرًا إلى الشبكة نفسها، فيطابق متوسط الميل في صفحة المنطقة." data-th-en="<strong>Readout under the cursor:</strong> elevation from the height model, slope from the published 5 m LOLA slope product downsampled to the same grid, so it matches the mean slope on the site page."><strong>القراءة تحت المؤشر:</strong> الارتفاع من نموذج الارتفاع، والميل من منتج LOLA المنشور للميل (5 متر) مصغَّرًا إلى الشبكة نفسها، فيطابق متوسط الميل في صفحة المنطقة.</li>
+    <li data-th-ar="<strong>التظليل:</strong> من اتجاه ثابت (سمت 315°، ارتفاع 35°) لقراءة التضاريس فقط، وليس إضاءة شمس حقيقية؛ إضاءة الشمس عند القطب الجنوبي لا تتجاوز بضع درجات فوق الأفق." data-th-en="<strong>Shading:</strong> from a fixed direction (azimuth 315°, elevation 35°) for reading terrain only, not real sunlight; at the south pole the Sun never climbs more than a few degrees above the horizon."><strong>التظليل:</strong> من اتجاه ثابت (سمت 315°، ارتفاع 35°) لقراءة التضاريس فقط، وليس إضاءة شمس حقيقية؛ إضاءة الشمس عند القطب الجنوبي لا تتجاوز بضع درجات فوق الأفق.</li>
+    <li data-th-ar="<strong>التقنية:</strong> three.js مضمّنة داخل مجلد الموقع (لا اتصال بأي خدمة خارجية)، والشبكات تُحمَّل كملفات ثنائية صغيرة، فلا حساب ثقيل في المتصفح." data-th-en="<strong>Technology:</strong> three.js is bundled inside the site folder (no external service), and the meshes load as small binary files, so the browser runs no heavy computation."><strong>التقنية:</strong> three.js مضمّنة داخل مجلد الموقع (لا اتصال بأي خدمة خارجية)، والشبكات تُحمَّل كملفات ثنائية صغيرة، فلا حساب ثقيل في المتصفح.</li>
+  </ul>
+
+  <div class="sec-head" style="margin-top:34px"><span class="num">05</span>
+    <h2 data-t-ar="التحقق" data-t-en="Verification">التحقق</h2></div>
+  <div class="tbl-wrap"><table>
+    <thead><tr>
+      <th data-t-ar="الفحص" data-t-en="Check">الفحص</th>
+      <th data-t-ar="النتيجة" data-t-en="Result">النتيجة</th></tr></thead>
+    <tbody>
+      <tr><td data-t-ar="خريطة الإضاءة مقابل خريطة الظل الدائم المنشورة" data-t-en="Illumination map against the published permanent-shadow map">خريطة الإضاءة مقابل خريطة الظل الدائم المنشورة</td>
+          <td data-t-ar="كل 2,692,062 بكسل ظل دائم إضاءتها صفر بالضبط." data-t-en="All 2,692,062 permanently shadowed pixels read exactly zero illumination.">كل 2,692,062 بكسل ظل دائم إضاءتها صفر بالضبط.</td></tr>
+      <tr><td data-t-ar="ثمانية مراكز ظلال منشورة (كابيوس، فوستيني، هاوورث، شوميكر…)" data-t-en="Eight published shadow centres (Cabeus, Faustini, Haworth, Shoemaker…)">ثمانية مراكز ظلال منشورة (كابيوس، فوستيني، هاوورث، شوميكر…)</td>
+          <td data-t-ar="كلها ظل دائم وإضاءتها صفر." data-t-en="All are permanently shadowed with zero illumination.">كلها ظل دائم وإضاءتها صفر.</td></tr>
+      <tr><td data-t-ar="أعلى بكسل إضاءة في منطقة قمّة قرب شاكليتون" data-t-en="Brightest pixel in the Peak near Shackleton region">أعلى بكسل إضاءة في منطقة قمّة قرب شاكليتون</td>
+          <td data-t-ar="0.85956، ودراسة منشورة مستقلة تعطي 0.85956 عند الإحداثيات نفسها." data-t-en="0.85956, and an independent published study gives 0.85956 at the same coordinates.">0.85956، ودراسة منشورة مستقلة تعطي 0.85956 عند الإحداثيات نفسها.</td></tr>
+      <tr><td data-t-ar="الميل المنشور مقابل ميل محسوب من نموذج الارتفاع" data-t-en="Published slope against slope computed from the height model">الميل المنشور مقابل ميل محسوب من نموذج الارتفاع</td>
+          <td data-t-ar="الفروق 0.02° في الوسيط للمناطق الثلاث." data-t-en="Differences of 0.02° in the median for all three regions.">الفروق 0.02° في الوسيط للمناطق الثلاث.</td></tr>
+      <tr><td data-t-ar="حساب 2027–2028 مقابل الخرائط المنشورة" data-t-en="2027–2028 computation against the published maps">حساب 2027–2028 مقابل الخرائط المنشورة</td>
+          <td data-t-ar="الإضاءة: 29.1% / 34.4% / 34.8% مقابل 26.5% / 33.4% / 36.7% المنشورة." data-t-en="Illumination: 29.1% / 34.4% / 34.8% against the published 26.5% / 33.4% / 36.7%.">الإضاءة: 29.1% / 34.4% / 34.8% مقابل 26.5% / 33.4% / 36.7% المنشورة.</td></tr>
+      <tr><td data-t-ar="مدى ارتفاع الشمس والأرض من Horizons" data-t-en="Sun and Earth elevation range from Horizons">مدى ارتفاع الشمس والأرض من Horizons</td>
+          <td data-t-ar="الشمس −1.5° إلى +4.1°، والأرض −6.7° إلى +11.5°، وهو ما يتوقعه التذبذب القمري عند هذه العروض." data-t-en="Sun −1.5° to +4.1°, Earth −6.7° to +11.5°, which is what lunar libration predicts at these latitudes.">الشمس −1.5° إلى +4.1°، والأرض −6.7° إلى +11.5°، وهو ما يتوقعه التذبذب القمري عند هذه العروض.</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="sec-head" style="margin-top:34px"><span class="num">06</span>
+    <h2 data-t-ar="الحدود" data-t-en="Limits">الحدود</h2></div>
+  <ul>
+    <li data-t-ar="الإضاءة المنشورة بدقة 60 متر مبنية على نموذج ارتفاع أقدم، فتقلّل القمم الصغيرة؛ لذلك قد تبدو الإضاءة في هذه الأداة أقل من حسابات بدقة أعلى." data-t-en="The published 60 m illumination is built on an older elevation model, so it under-reads small peaks; illumination here can therefore look lower than higher-resolution calculations.">الإضاءة المنشورة بدقة 60 متر مبنية على نموذج ارتفاع أقدم، فتقلّل القمم الصغيرة؛ لذلك قد تبدو الإضاءة في هذه الأداة أقل من حسابات بدقة أعلى.</li>
+    <li data-t-ar="متوسط الخرائط المنشورة على 2009–2013، وليس على يوم قمري واحد ولا على تاريخ مهمة محدد." data-t-en="The published maps average 2009–2013, not a single lunar day and not a specific mission date.">متوسط الخرائط المنشورة على 2009–2013، وليس على يوم قمري واحد ولا على تاريخ مهمة محدد.</li>
+    <li data-t-ar="خط الأفق محسوب حتى حافة النموذج (5–16 كم)؛ التضاريس الأبعد قد ترفع الأفق قليلًا، وأثرها صغير عند ارتفاع شمس لا يتجاوز 4°." data-t-en="The horizon is computed out to the model edge (5–16 km); more distant terrain could raise it slightly, with little effect at Sun elevations under 4°.">خط الأفق محسوب حتى حافة النموذج (5–16 كم)؛ التضاريس الأبعد قد ترفع الأفق قليلًا، وأثرها صغير عند ارتفاع شمس لا يتجاوز 4°.</li>
+    <li data-t-ar="الأرقام الزمنية عند تسع نقاط داخل المنطقة، وليست عند كل بكسل." data-t-en="The time-series figures are at nine points in the region, not at every pixel.">الأرقام الزمنية عند تسع نقاط داخل المنطقة، وليست عند كل بكسل.</li>
+    <li data-t-ar="حوالي 90% من بكسلات نموذج 5 متر مُستوفاة بالاستيفاء، وخطأ الميل التربيعي المتوسط 1.5–2.5°." data-t-en="About 90% of the 5 m model pixels are interpolated, with an RMS slope error of 1.5–2.5°.">حوالي 90% من بكسلات نموذج 5 متر مُستوفاة بالاستيفاء، وخطأ الميل التربيعي المتوسط 1.5–2.5°.</li>
+    <li data-t-ar="حدود فحص الجاهزية افتراضية من صاحب المشروع، وليست متطلبات رسمية من ناسا." data-t-en="The readiness thresholds are the project owner's defaults, not official NASA requirements.">حدود فحص الجاهزية افتراضية من صاحب المشروع، وليست متطلبات رسمية من ناسا.</li>
+    <li data-t-ar="الميل والإضاءة والاتصال هنا إشارة فرز أولي بين مناطق، وليست إقرارًا بأن الهبوط آمن؛ قرار الهبوط يحتاج تحليل مهمة وبيانات أعلى دقة." data-t-en="Slope, illumination and comms here are a first-pass screening signal between regions, not a statement that landing is safe; a landing decision needs mission analysis and higher-resolution data.">الميل والإضاءة والاتصال هنا إشارة فرز أولي بين مناطق، وليست إقرارًا بأن الهبوط آمن؛ قرار الهبوط يحتاج تحليل مهمة وبيانات أعلى دقة.</li>
+    <li data-t-ar="شبكة 40 متر في المجسّم تُظهر التضاريس الأكبر من نحو 80 مترًا؛ الحفر الصغيرة جدًا تُلخَّص ولا تختفي." data-t-en="The 40 m mesh in the 3D view shows terrain larger than about 80 m; very small craters are smoothed rather than removed.">شبكة 40 متر في المجسّم تُظهر التضاريس الأكبر من نحو 80 مترًا؛ الحفر الصغيرة جدًا تُلخَّص ولا تختفي.</li>
+  </ul>
+
+  <p class="small muted" style="margin-top:22px" data-t-ar="كل الأرقام في هذه الأداة مولّدة من ملفات البيانات الخام بسكربتات Python مرفقة مع المشروع (تحليل التضاريس، خط الأفق، استعلامات Horizons، حساب الحساسية)، ولا يوجد رقم مكتوب يدويًا."
+     data-t-en="Every number in this tool is generated from the raw data files by Python scripts included with the project (terrain analysis, horizon, Horizons queries, sensitivity), with no number typed by hand.">كل الأرقام في هذه الأداة مولّدة من ملفات البيانات الخام بسكربتات Python مرفقة مع المشروع (تحليل التضاريس، خط الأفق، استعلامات Horizons، حساب الحساسية)، ولا يوجد رقم مكتوب يدويًا.</p>
+
+  <footer class="sitefoot">LUNA NAVIGATOR — NASA Space Apps Challenge 2026 · Lunar Landing Site Navigator.</footer>
+</main>
+</div>
+<script src="chrome.js"></script>
+<script src="i18n.js"></script>
+</body>
+</html>

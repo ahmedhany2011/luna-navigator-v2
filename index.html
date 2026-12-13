@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LUNA NAVIGATOR — المقارنة والترتيب</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home"
+      data-title-ar="LUNA NAVIGATOR — اختيار موقع هبوط عند القطب الجنوبي"
+      data-title-en="LUNA NAVIGATOR — South-pole landing site selection">
+<div class="shell">
+<main>
+
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow"><i></i><span data-t-ar="CLPS / ملاحة القطب الجنوبي" data-t-en="CLPS / SOUTH POLAR NAVIGATION">CLPS / ملاحة القطب الجنوبي</span></div>
+      <h1><span data-t-ar="استكشف القمر." data-t-en="Explore the Moon.">استكشف القمر.</span>
+          <em data-t-ar="واعرف أفضل أماكن الهبوط." data-t-en="Discover the best places to land.">واعرف أفضل أماكن الهبوط.</em></h1>
+      <p data-t-ar="أداة بصرية لقراءة تضاريس القطب الجنوبي وضوء الشمس والظل ورؤية الأرض، قبل أن تبدأ نقاش المهمة."
+         data-t-en="A visual instrument for reading lunar terrain, light, shadow and Earth visibility before the mission conversation begins.">أداة بصرية لقراءة تضاريس القطب الجنوبي وضوء الشمس والظل ورؤية الأرض، قبل أن تبدأ نقاش المهمة.</p>
+      <div class="hero-actions">
+        <a class="btn btn-p" href="#compare"><span data-t-ar="ابدأ المقارنة" data-t-en="START COMPARING">ابدأ المقارنة</span> →</a>
+        <a class="btn btn-g" href="surface.html"><span data-t-ar="التضاريس ثلاثية الأبعاد" data-t-en="EXPLORE TERRAIN 3D">التضاريس ثلاثية الأبعاد</span> →</a>
+      </div>
+      <div class="demo-label" data-t-ar="[ واجهة تجريبية · كل رقم محسوب من بيانات LOLA وJPL Horizons ]"
+           data-t-en="[ DEMO INTERFACE · EVERY NUMBER COMPUTED FROM LOLA AND JPL HORIZONS ]">[ واجهة تجريبية · كل رقم محسوب من بيانات LOLA وJPL Horizons ]</div>
+    </div>
+    <div class="moon-wrap">
+      <div id="moon"></div>
+      <svg class="moon-ring" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <circle cx="200" cy="200" r="168" fill="none" stroke="rgba(56,189,248,.20)" stroke-width="1"/>
+        <circle cx="200" cy="200" r="186" fill="none" stroke="rgba(56,189,248,.10)" stroke-width="1" stroke-dasharray="2 7"/>
+        <path d="M32 236 A180 180 0 0 1 214 26" fill="none" stroke="rgba(56,189,248,.45)" stroke-width="1.4"/>
+      </svg>
+      <div class="mwin">
+        <div><span data-t-ar="نافذة المهمة" data-t-en="MISSION WINDOW">نافذة المهمة</span><b>CLPS / 2026</b></div>
+        <div><span data-t-ar="خط العرض" data-t-en="FOCUS LAT">خط العرض</span><b>89.90° S</b></div>
+        <div><span data-t-ar="نمط الخريطة" data-t-en="MAP MODE">نمط الخريطة</span><b>POLAR / NORTH-UP</b></div>
+        <div><span data-t-ar="الحالة" data-t-en="STATUS">الحالة</span><b class="ok" data-t-ar="جاهز" data-t-en="READY">جاهز</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="grid4">
+      <div class="panel"><div class="kpi">3<small data-t-ar="مناطق هبوط مرشّحة" data-t-en="CANDIDATE LANDING SITES">مناطق هبوط مرشّحة</small></div></div>
+      <div class="panel"><div class="kpi">48<small data-t-ar="تاريخ هبوط توضيحي" data-t-en="ILLUSTRATIVE LANDING DATES">تاريخ هبوط توضيحي</small></div></div>
+      <div class="panel"><div class="kpi" id="npts">1,326<small data-t-ar="نقطة أوزان" data-t-en="WEIGHT POINTS">نقطة أوزان</small></div></div>
+      <div class="panel"><div class="kpi">63,648<small data-t-ar="حالة محسوبة مسبقًا" data-t-en="PRE-COMPUTED CASES">حالة محسوبة مسبقًا</small></div></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="sec-head"><span class="num">01 / CONTEXT</span>
+      <h2 data-t-ar="لماذا هذا مهم" data-t-en="Why this matters">لماذا هذا مهم</h2></div>
+    <div class="panel">
+      <p class="lead" data-t-ar="الهبوط عند القطب الجنوبي سؤال تضاريس قبل أن يكون نقطة على خريطة: ارتفاعات متكسّرة، وضوء يتغيّر، وظلال دائمة، ورؤية أرض متقطّعة، كلها في وقت واحد."
+         data-t-en="Landing at the south pole is a terrain question before it is a pin on a map: broken relief, changing light, permanently shadowed regions and patchy Earth visibility, all at once.">الهبوط عند القطب الجنوبي سؤال تضاريس قبل أن يكون نقطة على خريطة: ارتفاعات متكسّرة، وضوء يتغيّر، وظلال دائمة، ورؤية أرض متقطّعة، كلها في وقت واحد.</p>
+      <p class="small muted" data-t-ar="ثلاث مناطق من قائمة ناسا للمناطق المرشّحة لمهمة Artemis III (إعلان أغسطس 2022): حرف الوصل، قمّة قرب شاكليتون، وكتلة مالابير. نستخدمها هنا كتمرين لاختيار موقع هبوط عند القطب الجنوبي، لا كتخطيط لهبوط Artemis. تحديث ناسا في أكتوبر 2024 قلّص القائمة إلى تسع مناطق ولم يبقَ من هذه الثلاث إلا كتلة مالابير، ومهمة Artemis III نفسها صارت في 2027 اختبارًا لمعدّات الهبوط في مدار أرضي منخفض، والهبوط المأهول مستهدف في 2028. كل رقم في هذه الأداة محسوب من بيانات LOLA الحقيقية ومن هندسة الشمس والأرض من JPL Horizons، ولا يوجد رقم تقديري واحد."
+         data-t-en="Three regions from NASA's Artemis III candidate landing region list (August 2022 announcement): Connecting Ridge, Peak near Shackleton and Malapert Massif. We use them here as a south-pole landing-site exercise, not as a plan for an Artemis landing. NASA's October 2024 update cut the list to nine regions and only Malapert Massif survives from these three, and Artemis III itself is now a 2027 low-Earth-orbit lander test with the crewed landing targeted for 2028. Every number in this tool is computed from real LOLA data and from Sun and Earth geometry from JPL Horizons. Not one figure is estimated.">ثلاث مناطق من قائمة ناسا للمناطق المرشّحة لمهمة Artemis III (إعلان أغسطس 2022): حرف الوصل، قمّة قرب شاكليتون، وكتلة مالابير. نستخدمها هنا كتمرين لاختيار موقع هبوط عند القطب الجنوبي، لا كتخطيط لهبوط Artemis. تحديث ناسا في أكتوبر 2024 قلّص القائمة إلى تسع مناطق ولم يبقَ من هذه الثلاث إلا كتلة مالابير، ومهمة Artemis III نفسها صارت في 2027 اختبارًا لمعدّات الهبوط في مدار أرضي منخفض، والهبوط المأهول مستهدف في 2028. كل رقم في هذه الأداة محسوب من بيانات LOLA الحقيقية ومن هندسة الشمس والأرض من JPL Horizons، ولا يوجد رقم تقديري واحد.</p>
+    </div>
+    <div class="grid4" style="margin-top:14px">
+      <div class="feature"><div class="n">01 / SURFACE</div>
+        <h3 data-t-ar="سطح القمر" data-t-en="Lunar surface">سطح القمر</h3>
+        <p data-t-ar="مجسّم ثلاثي الأبعاد للقمر وخرائط تضاريس حقيقية تربط الإحداثيات بالشكل الفعلي للأرض." data-t-en="A 3D Moon globe and real terrain maps that tie coordinates to the actual shape of the ground.">مجسّم ثلاثي الأبعاد للقمر وخرائط تضاريس حقيقية تربط الإحداثيات بالشكل الفعلي للأرض.</p></div>
+      <div class="feature"><div class="n">02 / EVIDENCE</div>
+        <h3 data-t-ar="تحليل التضاريس" data-t-en="Terrain analysis">تحليل التضاريس</h3>
+        <p data-t-ar="الميل والارتفاع والإضاءة ورؤية الأرض تُقرأ معًا، لا كدرجات منفصلة." data-t-en="Slope, elevation, illumination and Earth visibility read together, not as separate scores.">الميل والارتفاع والإضاءة ورؤية الأرض تُقرأ معًا، لا كدرجات منفصلة.</p></div>
+      <div class="feature"><div class="n">03 / DECISION</div>
+        <h3 data-t-ar="مقارنة المواقع" data-t-en="Site comparison">مقارنة المواقع</h3>
+        <p data-t-ar="ثلاثة مواقع في إطار واحد، والمقايضة بين التضاريس والطاقة والاتصال ظاهرة أمامك." data-t-en="Three sites in one frame, with the terrain, power and comms trade-off in plain view.">ثلاثة مواقع في إطار واحد، والمقايضة بين التضاريس والطاقة والاتصال ظاهرة أمامك.</p></div>
+      <div class="feature"><div class="n">04 / SOURCES</div>
+        <h3 data-t-ar="البيانات العلمية" data-t-en="Scientific data">البيانات العلمية</h3>
+        <p data-t-ar="كل رقم يُتتبَّع إلى LOLA وJPL Horizons وقائمة ناسا، والسكربتات مرفقة." data-t-en="Every number traces back to LOLA, JPL Horizons and NASA's list, with the scripts included.">كل رقم يُتتبَّع إلى LOLA وJPL Horizons وقائمة ناسا، والسكربتات مرفقة.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="compare">
+    <div class="sec-head"><span class="num">02 / COMPARE</span>
+      <h2 data-t-ar="المقارنة" data-t-en="Comparison">المقارنة</h2></div>
+    <p class="small muted" data-t-ar="المساحة: مربع 15×15 كم حول مركز كل منطقة. التضاريس بدقة 5 متر/بكسل. الإضاءة ورؤية الأرض من الخرائط المنشورة بدقة 60 متر/بكسل، ومتوسطها على 2009–2013."
+       data-t-en="Area: a 15×15 km square around each region centre. Terrain at 5 m/pixel. Illumination and Earth visibility from the published 60 m/pixel maps, averaged over 2009–2013.">المساحة: مربع 15×15 كم حول مركز كل منطقة. التضاريس بدقة 5 متر/بكسل. الإضاءة ورؤية الأرض من الخرائط المنشورة بدقة 60 متر/بكسل، ومتوسطها على 2009–2013.</p>
+    <div id="table"></div>
+  </section>
+
+  <section class="section">
+    <div class="sec-head"><span class="num">03 / RANK</span>
+      <h2 data-t-ar="الترتيب بالأوزان" data-t-en="Ranking by weights">الترتيب بالأوزان</h2></div>
+    <p data-t-ar="الدرجات معيارية بين المناطق الثلاث: 1 = الأفضل في هذا العامل، 0 = الأضعف. الأوزان افتراضية متساوية، وهي عنصر نائب حتى يختارها ويبرّرها صاحب المشروع."
+       data-t-en="Scores are normalised across the three sites: 1 = best on that factor, 0 = weakest. The equal weights are a default and a placeholder until the project owner chooses and justifies them.">الدرجات معيارية بين المناطق الثلاث: 1 = الأفضل في هذا العامل، 0 = الأضعف. الأوزان افتراضية متساوية، وهي عنصر نائب حتى يختارها ويبرّرها صاحب المشروع.</p>
+    <div class="grid2">
+      <div class="panel sl">
+        <h3 data-t-ar="الأوزان" data-t-en="Weights">الأوزان</h3>
+        <label for="wt"><span data-t-ar="التضاريس (الميل)" data-t-en="Terrain (slope)">التضاريس (الميل)</span><span class="val" id="wtv">33%</span></label>
+        <input id="wt" type="range" min="0" max="100" step="1" value="33">
+        <label for="wi"><span data-t-ar="الإضاءة" data-t-en="Illumination">الإضاءة</span><span class="val" id="wiv">33%</span></label>
+        <input id="wi" type="range" min="0" max="100" step="1" value="33">
+        <label for="wc"><span data-t-ar="رؤية الأرض (الاتصال)" data-t-en="Earth visibility (comms)">رؤية الأرض (الاتصال)</span><span class="val" id="wcv">34%</span></label>
+        <input id="wc" type="range" min="0" max="100" step="1" value="34">
+        <p class="small muted" style="margin-top:14px" data-t-ar="تحريك أي شريط يوزّع الباقي بالنسب نفسها بين العاملين الآخرين."
+           data-t-en="Moving one slider spreads the remainder between the other two in the same proportion.">تحريك أي شريط يوزّع الباقي بالنسب نفسها بين العاملين الآخرين.</p>
+        <div id="winnerBox" style="margin-top:16px"></div>
+      </div>
+      <div class="panel">
+        <h3 data-t-ar="الدرجات" data-t-en="Scores">الدرجات</h3>
+        <div id="scores"></div>
+        <p class="small muted" style="margin-top:12px" data-t-ar="الدرجة = مجموع (الوزن × الدرجة المعيارية) لكل عامل."
+           data-t-en="Score = the sum of (weight × normalised score) over the three factors.">الدرجة = مجموع (الوزن × الدرجة المعيارية) لكل عامل.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="sec-head"><span class="num">04 / SENSITIVITY</span>
+      <h2 data-t-ar="هل يصمد الترتيب؟" data-t-en="Does the ranking hold?">هل يصمد الترتيب؟</h2></div>
+    <p data-t-ar="حُسب الفائز على شبكة كاملة من الأوزان (خطوة 0.02، أي 1,326 نقطة)، ثم مرة أخرى لكل نقطة وزن مع كل تاريخ من 48 تاريخًا توضيحيًا."
+       data-t-en="The winner was computed across the whole weight space (step 0.02, 1,326 points), then again for every weight point against each of the 48 illustrative dates.">حُسب الفائز على شبكة كاملة من الأوزان (خطوة 0.02، أي 1,326 نقطة)، ثم مرة أخرى لكل نقطة وزن مع كل تاريخ من 48 تاريخًا توضيحيًا.</p>
+    <div class="grid2">
+      <div class="panel">
+        <h3 data-t-ar="خريطة الأوزان" data-t-en="Weight map">خريطة الأوزان</h3>
+        <p class="small muted" data-t-ar="كل نقطة = وزن. اللون = المنطقة الفائزة عند هذا الوزن." data-t-en="Each dot is a weight. Colour = the site that wins at that weight.">كل نقطة = وزن. اللون = المنطقة الفائزة عند هذا الوزن.</p>
+        <div class="small" style="text-align:center;font-weight:600;margin-bottom:2px" data-t-ar="التضاريس 100%" data-t-en="TERRAIN 100%">التضاريس 100%</div>
+        <div class="chart-box" style="padding:4px 6px"><svg id="tri" viewBox="0 0 400 316" role="img" aria-label="weight space map"></svg></div>
+        <div class="small" style="display:flex;justify-content:space-between;font-weight:600;margin-top:4px"><span data-t-ar="الإضاءة 100%" data-t-en="ILLUM 100%">الإضاءة 100%</span><span data-t-ar="الاتصال 100%" data-t-en="COMMS 100%">الاتصال 100%</span></div>
+        <div class="legend" id="triLegend"></div>
+      </div>
+      <div class="panel">
+        <h3 data-t-ar="حصّة كل منطقة من الفوز" data-t-en="How often each site wins">حصّة كل منطقة من الفوز</h3>
+        <div id="shares"></div>
+        <h3 style="margin-top:22px" data-t-ar="نقاط الانقلاب" data-t-en="Flip points">نقاط الانقلاب</h3>
+        <div id="flips"></div>
+      </div>
+    </div>
+    <div class="panel" style="margin-top:14px">
+      <h3 data-t-ar="مع التواريخ" data-t-en="With dates">مع التواريخ</h3>
+      <p class="small muted" data-t-ar="الإضاءة والاتصال يُعاد حسابهما لكل تاريخ من 48 تاريخًا توضيحيًا (يوم 1 ويوم 16 من كل شهر، 2027–2028، مدة سطحية 6.5 يوم)، مع بقاء التضاريس ثابتة. هذه التواريخ سيناريوهات لظروف القطب الجنوبي، وليست نوافذ هبوط لمهمة Artemis III."
+         data-t-en="Illumination and comms are recomputed for each of the 48 illustrative dates (day 1 and day 16 of every month, 2027–2028, 6.5-day surface stay), with terrain held fixed. These dates are south-pole condition scenarios, not Artemis III landing windows.">الإضاءة والاتصال يُعاد حسابهما لكل تاريخ من 48 تاريخًا توضيحيًا (يوم 1 ويوم 16 من كل شهر، 2027–2028، مدة سطحية 6.5 يوم)، مع بقاء التضاريس ثابتة. هذه التواريخ سيناريوهات لظروف القطب الجنوبي، وليست نوافذ هبوط لمهمة Artemis III.</p>
+      <div id="dates"></div>
+      <p style="margin-top:14px"><a class="btn btn-g" href="mission.html"><span data-t-ar="افتح صفحة التواريخ كاملة" data-t-en="OPEN THE FULL DATES PAGE">افتح صفحة التواريخ كاملة</span> →</a></p>
+    </div>
+  </section>
+
+  <div class="note" style="margin-top:26px">
+    <strong data-t-ar="ما لا تقوله هذه الأداة:" data-t-en="What this tool does not say:">ما لا تقوله هذه الأداة:</strong>
+    <span data-t-ar="الإضاءة المنشورة بدقة 60 متر مبنية على نموذج ارتفاع قديم، فتقلّل القمم الصغيرة. الأرقام صالحة للمقارنة بين المناطق، وليست وعدًا بضوء مستمر عند نقطة بعينها. التفاصيل في صفحة المنهجية."
+          data-t-en="The published 60 m illumination is built on an older elevation model, so it under-reads small peaks. The numbers are valid for comparing sites, not a promise of continuous light at any single point. Details on the method page.">الإضاءة المنشورة بدقة 60 متر مبنية على نموذج ارتفاع قديم، فتقلّل القمم الصغيرة. الأرقام صالحة للمقارنة بين المناطق، وليست وعدًا بضوء مستمر عند نقطة بعينها. التفاصيل في صفحة المنهجية.</span>
+  </div>
+
+  <footer class="sitefoot">
+    <div data-t-ar="المصادر: LOLA 5 m/px DEMs (PGDA, NASA GSFC) · خرائط الإضاءة ورؤية الأرض (LOLA, MIT) · هندسة الشمس والأرض (JPL Horizons) · قائمة المناطق المرشّحة (NASA، 2022) وتحديثها (2024) وخطة Artemis III الحالية (2026). كل الأرقام محسوبة من الملفات الخام، والسكربتات مرفقة مع المشروع. صورة القمر: NASA SVS CGI Moon Kit (LRO/LOLA)."
+         data-t-en="Sources: LOLA 5 m/px DEMs (PGDA, NASA GSFC) · illumination and Earth-visibility maps (LOLA, MIT) · Sun and Earth geometry (JPL Horizons) · NASA candidate region list (2022), its 2024 update, and the current Artemis III plan (2026). Every number is computed from the raw files, with the scripts included. Moon texture: NASA SVS CGI Moon Kit (LRO/LOLA).">المصادر: LOLA 5 m/px DEMs (PGDA, NASA GSFC) · خرائط الإضاءة ورؤية الأرض (LOLA, MIT) · هندسة الشمس والأرض (JPL Horizons) · قائمة المناطق المرشّحة (NASA، 2022) وتحديثها (2024) وخطة Artemis III الحالية (2026). كل الأرقام محسوبة من الملفات الخام، والسكربتات مرفقة مع المشروع. صورة القمر: NASA SVS CGI Moon Kit (LRO/LOLA).</div>
+  </footer>
+</main>
+</div>
+
+<script type="importmap">{"imports":{"three":"./three.module.min.js"}}</script>
+<script src="chrome.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+<script type="module" src="moon.js"></script>
+</body>
+</html>

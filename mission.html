@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LUNA NAVIGATOR — تاريخ المهمة</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="mission"
+      data-title-ar="LUNA NAVIGATOR — تاريخ المهمة"
+      data-title-en="LUNA NAVIGATOR — Mission dates">
+<div class="shell">
+<main>
+  <div class="eyebrow"><i></i><span data-t-ar="MISSION / DATES" data-t-en="MISSION / DATES">MISSION / DATES</span></div>
+  <h1 data-t-ar="تاريخ المهمة" data-t-en="Mission dates">تاريخ المهمة</h1>
+
+  <div class="note" style="margin:16px 0 0">
+    <strong data-t-ar="لماذا تتغيّر رؤية الأرض؟" data-t-en="Why does Earth visibility change?">لماذا تتغيّر رؤية الأرض؟</strong>
+    <span data-t-ar="القمر يدور حول الأرض فيبقى وجهه نفسه نحوها، لكنه يتذبذب حول هذا الوضع بمقدار ±6.7° شهريًا. عند عرض 89.5° جنوبًا يعني ذلك أن قرص الأرض يصعد ويهبط حول الأفق بمقدار عدة درجات، فيغيب تحت الأفق نحو نصف كل شهر، ويحجبه التضاريس في أوقات أخرى. لهذا تتغيّر نوافذ الاتصال جذريًا من تاريخ لآخر."
+          data-t-en="The Moon orbits Earth and keeps the same face toward it, but it rocks around that attitude by ±6.7° every month. At 89.5° south that means the Earth disc rises and falls around the horizon by several degrees, sits below it for roughly half of each month, and is hidden by terrain at other times. That is why comms windows shift so sharply from one date to the next.">القمر يدور حول الأرض فيبقى وجهه نفسه نحوها، لكنه يتذبذب حول هذا الوضع بمقدار ±6.7° شهريًا. عند عرض 89.5° جنوبًا يعني ذلك أن قرص الأرض يصعد ويهبط حول الأفق بمقدار عدة درجات، فيغيب تحت الأفق نحو نصف كل شهر، ويحجبه التضاريس في أوقات أخرى. لهذا تتغيّر نوافذ الاتصال جذريًا من تاريخ لآخر.</span>
+  </div>
+
+  <p class="lead" data-t-ar="ارتفاع الشمس والأرض محسوب من JPL Horizons عند مركز كل منطقة، كل ساعة، ثم قُورن بخط الأفق المحلي المستخرج من نموذج الارتفاع بدقة 5 متر. الشمس تُرى عندما يتجاوز ارتفاعها خط الأفق في اتجاهها."
+     data-t-en="Sun and Earth elevation are computed from JPL Horizons at each region centre, hour by hour, then compared with the local horizon taken from the 5 m elevation model. The Sun is seen when its elevation clears the horizon in its own azimuth.">ارتفاع الشمس والأرض محسوب من JPL Horizons عند مركز كل منطقة، كل ساعة، ثم قُورن بخط الأفق المحلي المستخرج من نموذج الارتفاع بدقة 5 متر. الشمس تُرى عندما يتجاوز ارتفاعها خط الأفق في اتجاهها.</p>
+
+  <div class="panel" style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">
+    <label for="dateSel" style="font-weight:600;font-size:14px" data-t-ar="تاريخ السيناريو:" data-t-en="Scenario date:">تاريخ السيناريو:</label>
+    <select id="dateSel"></select>
+    <span class="small muted" data-t-ar="مدة السطح: 6.5 يوم (156 ساعة) من منتصف ليل اليوم المختار UTC"
+          data-t-en="Surface stay: 6.5 days (156 hours) from midnight UTC of the chosen day">مدة السطح: 6.5 يوم (156 ساعة) من منتصف ليل اليوم المختار UTC</span>
+  </div>
+
+  <div class="panel" id="rankBox"></div>
+  <div id="siteCards"></div>
+
+  <div class="section">
+    <div class="sec-head"><span class="num">02 / CONTINGENCY</span>
+      <h2 data-t-ar="فحص الجاهزية وقرار الطوارئ" data-t-en="Readiness check and contingency">فحص الجاهزية وقرار الطوارئ</h2></div>
+    <div class="panel">
+      <p class="small muted" style="margin-top:0" data-t-ar="التواريخ هنا سيناريوهات توضيحية لظروف القطب الجنوبي (يوم 1 ويوم 16 من كل شهر، 2027–2028)، وليست نوافذ هبوط لمهمة Artemis III. وإذا تغيّرت الظروف قبل المهمة، هذه الحدود تحدد هل الموقع ما زال صالحًا، ومن البديل. الحدود افتراضية وقابلة للتعديل، وليست متطلبات رسمية من ناسا."
+         data-t-en="The dates here are illustrative south-pole condition scenarios (day 1 and day 16 of each month, 2027–2028), not Artemis III landing windows. If conditions change before the mission, these thresholds say whether a site is still valid and what the fallback is. The thresholds are defaults, adjustable, and not official NASA requirements.">التواريخ هنا سيناريوهات توضيحية لظروف القطب الجنوبي (يوم 1 ويوم 16 من كل شهر، 2027–2028)، وليست نوافذ هبوط لمهمة Artemis III. وإذا تغيّرت الظروف قبل المهمة، هذه الحدود تحدد هل الموقع ما زال صالحًا، ومن البديل. الحدود افتراضية وقابلة للتعديل، وليست متطلبات رسمية من ناسا.</p>
+      <div style="display:flex;gap:20px;flex-wrap:wrap;align-items:flex-end;margin-top:6px">
+        <label class="small"><span data-t-ar="أقل إضاءة مقبولة %" data-t-en="Min illumination %">أقل إضاءة مقبولة %</span><br>
+          <input id="thSun" type="number" value="30" min="0" max="100" step="5" style="width:96px"></label>
+        <label class="small"><span data-t-ar="أقل رؤية للأرض %" data-t-en="Min Earth visibility %">أقل رؤية للأرض %</span><br>
+          <input id="thEarth" type="number" value="25" min="0" max="100" step="5" style="width:96px"></label>
+        <label class="small"><span data-t-ar="أقصى متوسط ميل °" data-t-en="Max mean slope °">أقصى متوسط ميل °</span><br>
+          <input id="thSlope" type="number" value="15" min="0" max="60" step="1" style="width:96px"></label>
+      </div>
+      <div id="verdict" style="margin-top:16px"></div>
+    </div>
+  </div>
+
+  <div class="note" style="margin-top:20px" data-t-ar="الخط الرمادي = نطاق خط الأفق عند تسع نقاط داخل المنطقة (أدنى وأعلى)، والخط المتقطّع = الوسيط. المنطقة الملوّنة أسفل الخط المتقطّع مظللة. الارتفاعات محسوبة عند مركز المنطقة من هندسة Horizons، والأفق من نموذج LOLA بدقة 5 متر."
+       data-t-en="Grey band = the horizon range across nine points in the region (lowest and highest), dashed line = the median. The shaded area below the dashed line is in shadow. Elevations are computed at the region centre from Horizons geometry, the horizon from the 5 m LOLA model.">الخط الرمادي = نطاق خط الأفق عند تسع نقاط داخل المنطقة (أدنى وأعلى)، والخط المتقطّع = الوسيط. المنطقة الملوّنة أسفل الخط المتقطّع مظللة. الارتفاعات محسوبة عند مركز المنطقة من هندسة Horizons، والأفق من نموذج LOLA بدقة 5 متر.</div>
+
+  <footer class="sitefoot" data-t-ar="هندسة الشمس والأرض: JPL Horizons API (observer coord@301) · خط الأفق: LOLA 5 m/px DEM · نموذج الإضاءة المنشور: LOLA 60 m/px."
+          data-t-en="Sun and Earth geometry: JPL Horizons API (observer coord@301) · horizon: LOLA 5 m/px DEM · published illumination model: LOLA 60 m/px.">هندسة الشمس والأرض: JPL Horizons API (observer coord@301) · خط الأفق: LOLA 5 m/px DEM · نموذج الإضاءة المنشور: LOLA 60 m/px.</footer>
+</main>
+</div>
+<script src="chrome.js"></script>
+<script src="i18n.js"></script>
+<script src="mission.js"></script>
+</body>
+</html>
