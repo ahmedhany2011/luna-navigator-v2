@@ -18,7 +18,7 @@ scripts use `LUNA.T(ar, en)`. Layout uses logical CSS properties, so RTL and LTR
 ## Files
 `style.css` · `chrome.js` (sidebar, top bar, mobile tab bar) · `i18n.js` · `app.js` · `mission.js` ·
 `site.js` · `surface.js` · `moon.js` · `data.json` · `meta.json` · `Site*_elev.bin`, `Site*_slope.bin` ·
-`three.module.min.js`, `OrbitControls.js` (three.js r160, MIT) · `moon_2k.jpg` (NASA SVS CGI Moon Kit, LRO/LOLA)
+`three.module.min.js`, `OrbitControls.js` (three.js r160, MIT) · `moon_2k.jpg` (LRO WAC global mosaic, NASA Moon Trek / Solar System Treks)
 
 Everything is served from this folder. No CDN, no external requests at runtime.
 
